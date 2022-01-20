@@ -1,4 +1,6 @@
-# How to execute BombCrypto bot
+
+***
+
 
 #### First of all, you need to follow the [Requirements](https://github.com/guimatheus92/Bot_BombCrypto#requirements) topic available in this repo.
 
