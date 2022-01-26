@@ -2,14 +2,13 @@
 ***
 
 
-### First of all, you need to follow the [Requirements](https://github.com/guimatheus92/Bot_BombCrypto#requirements) topic available in this repo.
+#### First of all, you need to follow the [Requirements](https://github.com/guimatheus92/Bot_BombCrypto#requirements) topic available in this repo.
 
 #### How to change your scale on screen:
-* #### How to scale your screen at 100%: https://support.microsoft.com/en-us/windows/view-display-settings-in-windows-37f0e05e-98a9-474c-317a-e85422daa8bb
+* How to scale your screen at 100%: https://support.microsoft.com/en-us/windows/view-display-settings-in-windows-37f0e05e-98a9-474c-317a-e85422daa8bb
  
 #### Download Python:
-* #### Where to download Python: https://www.python.org/downloads/release/python-399/
-
+* Where to download Python: https://www.python.org/downloads/release/python-399/
 
 ***
 
