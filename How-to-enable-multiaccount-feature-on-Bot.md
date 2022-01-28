@@ -43,6 +43,6 @@ After downloading Brave, you'll need to create a profile. _**Even you if you wan
 
 ![MultipleProfiles](https://github.com/guimatheus92/Bot_BombCrypto/blob/main/static/img/readme/brave-many-profiles.png)
 
-5. Go to `config.yal` file and write down the profile names you just created into separate lines and you are good to go!
+5. Go to `config.yaml` file and write down the profile names you just created into separate lines and you are good to go!
 
 ![ProfileOnConfig](https://github.com/guimatheus92/Bot_BombCrypto/blob/main/static/img/readme/bot-multiaccount.png)
