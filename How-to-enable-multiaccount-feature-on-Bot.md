@@ -13,7 +13,11 @@ With that being said, you can download and install Brave from the weblink below.
 
 #### Change browser flags
 
-After downloading, you need to change some flags (it works on Google Chrome as well). With these flags you will be able to run any BombCrypto account from background without worrying if there's any progress being blocked.
+After downloading, you _will need_ to pin the metamask icon extension into Brave bar as image below, so the bot can find the image correctly.
+
+![MetamaskExtension](https://github.com/guimatheus92/Bot_BombCrypto/blob/main/static/img/readme/metamask-icon-extension.png)
+
+After that, you need to change some flags (it works on Google Chrome as well). With these flags you will be able to run any BombCrypto account from background without worrying if there's any progress being blocked.
 
 1. In the URL bar, type brave://flags
 2. Type `Calculate window occlusion on Windows` into the search bar.
