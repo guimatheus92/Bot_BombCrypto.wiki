@@ -27,7 +27,7 @@ After that you need to create a profile on the browser in order to pass the same
 Follow the example below:
 
 After downloading Brave, you'll need to create a profile. _**Even you if you want to work with only one account on BombCrypto!**_
-1. To do that, go to the left panel menu on Brave as image below:
+1. To do that, go to the right panel menu on Brave as image below:
 
 ![CreateNewProfile](https://github.com/guimatheus92/Bot_BombCrypto/blob/main/static/img/readme/brave-create-new-profile.png)
 
