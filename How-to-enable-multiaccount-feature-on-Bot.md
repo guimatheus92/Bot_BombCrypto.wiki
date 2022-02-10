@@ -19,10 +19,10 @@ After downloading, you _will need_ to pin the metamask icon extension into Brave
 
 After that, you need to change some flags (it works on Google Chrome as well). With these flags you will be able to run any BombCrypto account from background without worrying if there's any progress being blocked.
 
-1. In the URL bar, type brave://flags
-2. Type `Calculate window occlusion on Windows` into the search bar.
+1. In the URL bar, type `brave://flags`
+2. Type `Calculate window occlusion on Windows` into the search bar.  
+**Note: If you cannot find `Calculate window occlusion on Windows`, search for `Temporarily unexpire M96 flags` first, `Enabled` it and try again.**
 3. Switch `Calculate window occlusion on Windows` to `Disabled`. Relaunch the browser.
-4. If you cannot find `Calculate window occlusion on Windows`, search for `Temporarily unexpire M96 flags` first, `Enabled` it and try again.
 
 **Note: You can also access them through `brave://flags/#calculate-native-win-occlusion` or `brave://flags/#temporary-unexpire-flags-m96`.**  
 **On Google Chrome you can find them through `chrome://flags/#calculate-native-win-occlusion` or `chrome://flags/#temporary-unexpire-flags-m96`.**  
